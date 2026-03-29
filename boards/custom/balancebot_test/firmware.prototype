@@ -1,0 +1,13 @@
+{
+    "board_id": 36,
+    "magic": "PX4FWv1",
+    "description": "Firmware for the Balance Bot Test (Teensy 4.1 + ICM-20948)",
+    "image": "",
+    "build_time": 0,
+    "summary": "BalanceBot Test",
+    "version": "0.1",
+    "image_size": 0,
+    "image_maxsize": 0,
+    "git_identity": "",
+    "board_revision": 0
+}

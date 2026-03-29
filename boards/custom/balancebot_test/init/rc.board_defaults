@@ -1,0 +1,15 @@
+#!/bin/sh
+#
+# BalanceBot Test -- board defaults
+#------------------------------------------------------------------------------
+
+param set-default SDLOG_MODE 0
+param set-default SYS_USB_AUTO 2
+param save
+
+# Start USB MAVLink console early (before rcS USB block)
+# sercon registers the CDC-ACM device, mavlink listens on it
+sercon
+mavlink start -d /dev/ttyACM0
+
+echo "[balancebot] rc.board_defaults done" >> /fs/microsd/boot_log.txt

@@ -1,0 +1,7 @@
+#!/bin/sh
+#
+# BalanceBot Test -- board extras
+#------------------------------------------------------------------------------
+
+echo "[balancebot] rc.board_extras reached" >> /fs/microsd/boot_log.txt
+dmesg >> /fs/microsd/boot_log.txt

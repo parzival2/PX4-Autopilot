@@ -1,0 +1,17 @@
+#!/bin/sh
+#
+# BalanceBot Test -- board sensor startup
+#
+# Minimal: only ICM-20948 on SPI + board ADC
+#------------------------------------------------------------------------------
+
+board_adc start
+
+# ICM-20948 on LPSPI4 (Teensy SPI0: pins 10-13)
+#   -s     SPI mode
+#   -b 4   SPI bus 4 = LPSPI4
+#   -c 0   Chip-select index 0
+#   -f 1000  SPI clock 1 MHz (reliable for Adafruit breakout wiring)
+#   -R 0   Rotation 0 (adjust for your IMU orientation on PCB)
+#   -M     Enable internal AK09916 magnetometer
+icm20948 -s -b 4 -c 0 -f 1000 -R 0 -M start
